@@ -1,0 +1,3 @@
+# BaseController
+
+## Utility methods
