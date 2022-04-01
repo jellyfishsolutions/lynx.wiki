@@ -2,10 +2,10 @@
 
 ## Index
 * Responses
-> * `error`
+  * `error`
 * Utility methods
-> `postConstructor`
-> `addToContext`
+  * `postConstructor`
+  * `addToContext`
 
 ## Responses
 
