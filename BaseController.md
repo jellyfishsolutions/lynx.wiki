@@ -1,5 +1,38 @@
 # BaseController
 
+## Responses
+
+### `error(status: number, message: string): StatusError`
+
+Utility method to generate an error with a status code. This method should be used instead of the usual throw new Error(msg). In this way, a proper HTTP status code can be used (for example, 404 or 500), instead of the default 400.
+
+Parameters:
+* status: the http status code to return
+* message: the error message
+* return a new @type StatusError object
+
+#### Example
+
+```typescript
+@Route(APISettings.baseUrl + '/customers')
+export default class CustomersController extends BaseController {
+    @API()
+    @Verify(notCustomerUser)
+    @Body('d', loginSchema)
+    @POST('/login')
+    async performLogin(
+        d: ValidateObject<{ email: string; password: string }>,
+        req: Request
+    ) {
+        if (!d.isValid) {
+            throw this.error(403, 'empty email or password');
+        }
+        ....
+    }
+}
+```
+
+
 ## Utility methods
 
 ### `async postConstructor()`
@@ -57,36 +90,6 @@ Inside the template:
   <h1 class="h3 mb-0 text-gray-800">{{ title }} </h1>
     
 {% endblock %}
-```
-
-### `error(status: number, message: string): StatusError`
-
-Utility method to generate an error with a status code. This method should be used instead of the usual throw new Error(msg). In this way, a proper HTTP status code can be used (for example, 404 or 500), instead of the default 400.
-
-Parameters:
-* status: the http status code to return
-* message: the error message
-* return a new @type StatusError object
-
-#### Example
-
-```typescript
-@Route(APISettings.baseUrl + '/customers')
-export default class CustomersController extends BaseController {
-    @API()
-    @Verify(notCustomerUser)
-    @Body('d', loginSchema)
-    @POST('/login')
-    async performLogin(
-        d: ValidateObject<{ email: string; password: string }>,
-        req: Request
-    ) {
-        if (!d.isValid) {
-            throw this.error(403, 'empty email or password');
-        }
-        ....
-    }
-}
 ```
 
 ### `route(name: string, parameters?: any): string`
