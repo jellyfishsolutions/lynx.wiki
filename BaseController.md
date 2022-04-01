@@ -10,6 +10,19 @@ It is possible to override this method to perform any async initialization.
 #### Example
 We typically use this method to create a logic folder inside the `Media` entity system, in order to manage uploaded media.
 ```typescript
-...
+const UPLOAD_PATH = '/cms_assets/';
+
+@Route('/admin/assets')
+export default class AssetController extends BaseController {
+    private static folder: Media;
+
+    async postConstructor() {
+        await super.postConstructor();
+        AssetController.folder = await Media.mkdir(UPLOAD_PATH);
+    }
+
+    ...
+}
+
 
 ```
