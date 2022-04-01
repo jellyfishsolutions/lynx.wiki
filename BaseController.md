@@ -88,3 +88,45 @@ export default class CustomersController extends BaseController {
     }
 }
 ```
+
+### `route(name: string, parameters?: any): string`
+This method generates a url to a route starting from the route name and optionally its parameters. If a parameter not is used to generate the route url, it will be appended as a query parameter.
+
+Parameters:
+* name: the name of the route
+* parameters: a plain object containing the parameters for the route.
+
+#### Example
+With the following method, annotated with `Name`,
+```typescript
+...
+    @Name('ajax-selection')
+    @API()
+    @GET('/ajaxRequest/:entityName/:id/:field')
+    async ajaxRequest(
+        entityName: string,
+        id: any,
+        field: string,
+        req: Request
+    ) {
+        return this.performAjaxRequest(entityName, id, field, req);
+    }
+```
+
+```typescript
+this.route('ajax-selection', { entityName: 'name', id: 1, field: 'test' })  
+```
+results to `/ajaxRequest/name/1/test`.
+
+```typescript
+this.route('ajax-selection', { entityName: 'name', id: 1, field: 'test', page: 5, order: 'creation' })  
+```
+results to `/ajaxRequest/name/1/test?page=5&order=creation`.
+
+```typescript
+this.route('no_tagged_name', { page: 5, id: 1 })  
+```
+results to `no_tagged_name?page=5&id=1`.
+
+
+
