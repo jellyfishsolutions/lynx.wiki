@@ -1,5 +1,12 @@
 # BaseController
 
+## Index
+* Responses
+> `error`
+* Utility methods
+> `postConstructor`
+> `addToContext`
+
 ## Responses
 
 ### `error(status: number, message: string): StatusError`
