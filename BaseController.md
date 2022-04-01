@@ -26,3 +26,35 @@ export default class AssetController extends BaseController {
 
 
 ```
+
+### public addToContext(req: Request, key: string, value: any)
+Add a value to the current request context. Any variable added with this method will available in the template context thought the `render` method.
+
+Parameters:
+* req: the current Request
+* key: the key of the value to add
+* value: the value to add
+
+#### Example
+
+```typescript
+@Route("/")
+export default class MainController extends BaseController {
+    @Name("fe_index")
+    @AsyncVerify(authUser)
+    @GET("/")
+    async goIndex(req: Request): Promise<Response> {
+        this.addToContext(req, "title", this.tr("fe.titles.home-page", req));
+        return this.render("frontend/index", req);
+    }
+}
+```
+
+Inside the template:
+```njk
+{% block body %}
+
+  <h1 class="h3 mb-0 text-gray-800">{{ title }} </h1>
+    
+{% endblock %}
+```
