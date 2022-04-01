@@ -27,7 +27,7 @@ export default class AssetController extends BaseController {
 
 ```
 
-### public addToContext(req: Request, key: string, value: any)
+### `public addToContext(req: Request, key: string, value: any)`
 Add a value to the current request context. Any variable added with this method will available in the template context thought the `render` method.
 
 Parameters:
