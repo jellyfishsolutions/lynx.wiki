@@ -40,6 +40,18 @@ export default class CustomersController extends BaseController {
 }
 ```
 
+### `render(view: string, req: Request, context?: any): RenderResponse`
+Generate a web page starting from a template and using a generated context.
+
+Parameters:
+* view: the name of the view
+* req: the request object
+* context: a plain object containing any necessary data needed by the view
+
+#### Example
+```typescript
+```
+
 
 ## Utility methods
 
