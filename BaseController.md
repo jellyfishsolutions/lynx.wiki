@@ -2,10 +2,10 @@
 
 ## Index
 * [Responses](#responses)
-  * `error`
-* Utility methods
-  * `postConstructor`
-  * `addToContext`
+  * [`error`](#errorstatus-number-message-string-statuserror)
+* [Utility methods](#utility-methods)
+  * [`postConstructor`](#async-postconstructor)
+  * [`addToContext`](#public-addtocontextreq-request-key-string-value-any)
 
 ## Responses
 
