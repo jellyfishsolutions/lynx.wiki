@@ -1,7 +1,7 @@
 # BaseController
 
 ## Index
-* [Responses](##responses)
+* [Responses](#responses)
   * `error`
 * Utility methods
   * `postConstructor`
