@@ -6,6 +6,7 @@
 * [Utility methods](#utility-methods)
   * [`postConstructor`](#async-postconstructor)
   * [`addToContext`](#public-addtocontextreq-request-key-string-value-any)
+  * [`route`](#routename-string-parameters-any-string)
 
 ## Responses
 
