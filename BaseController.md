@@ -9,6 +9,9 @@
   * [`postConstructor`](#async-postconstructor)
   * [`addToContext`](#public-addtocontextreq-request-key-string-value-any)
   * [`route`](#routename-string-parameters-any-string)
+  * [`addFlashMessage`](#addflashmessagemsg-flashmessage-req-request)
+  * [`addSuccessMessage`](#addsuccessmessagemsg-string-req-request)
+  * [`addErrorMessage`](#adderrormessagemsg-string-req-request)
 
 ## Responses
 
