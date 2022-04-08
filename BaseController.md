@@ -92,6 +92,11 @@ Parameters:
 Notes:
 This method correctly works with both file path or the `Media` entity, that encapsulate, for example, an uploaded resource.
 Moreover, the `options` parameter allows to specify the width and/or height of the final image, that is resized.
+If a file path is specified, it is used directly to the usual `download` express implementation:
+```typescript
+...
+res.download(path);
+```
 
 #### Example
 
