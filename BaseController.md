@@ -15,6 +15,8 @@
   * [`addFlashMessage`](#addflashmessagemsg-flashmessage-req-request)
   * [`addSuccessMessage`](#addsuccessmessagemsg-string-req-request)
   * [`addErrorMessage`](#adderrormessagemsg-string-req-request)
+* [Send Emails](#send-emails)
+  * [`sendRawMail`](#async-sendrawmaildest-string--string-subject-string-text-string-html-string)
 
 ## Responses
 
@@ -257,7 +259,7 @@ Parameters:
 ## Send Emails
 The `BaseController` class defines methods to directly send emails, using the client configured globally in the application.
 
-### async sendRawMail(dest: string | string[], subject: string, text: string, html: string)
+### `async sendRawMail(dest: string | string[], subject: string, text: string, html: string)`
 Utility method to send emails from a controller.
 This method is similar to the `sendMail` method, but define a lower level API. Indeed, it directly accepts the text and the html of the email, and not the templates urls.
 
