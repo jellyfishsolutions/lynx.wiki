@@ -253,3 +253,6 @@ Add an error flash message in the current request.
 Parameters:
 * msg: the string (can be localized) of the message
 * req: the request
+
+## Send Emails
+The `BaseController` class defines methods to directly send emails, using the client configured globally in the application.
