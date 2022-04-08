@@ -82,6 +82,36 @@ async index(): Promise<Response> {
 }
 ```
 
+### `download(path: string | Media, options?: FileOptions): FileResponse`
+Generate a response suitable to file download. This method can also be used to generate images of specific dimensions.
+
+Parameters:
+* path: the string path of the file, or a Media object to be downloaded
+* options: options to correctly generate the output file
+
+Notes:
+This method correctly works with both file path or the `Media` entity, that encapsulate, for example, an uploaded resource.
+Moreover, the `options` parameter allows to specify the width and/or height of the final image, that is resized.
+
+#### Example
+
+Usage with the `Media` entity
+```typescript
+    @Name('preview_gallery_element_2')
+    @GET('/gallery2/preview/')
+    async mediaPreview(req: Request) {
+        let id = req.query.id as any;
+        let media = await MediaEntity.findBySlugOrId(id);
+        if (!media) {
+            throw this.error(404, 'Media not found');
+        }
+        if (media.mimetype == 'image/svg+xml') {
+            return this.download(media);
+        }
+        return this.download(media, { width: 300 });
+    }
+```
+
 
 ## Utility methods
 
