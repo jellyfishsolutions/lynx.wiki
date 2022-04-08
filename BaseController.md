@@ -7,6 +7,7 @@
   * [`redirect`](#redirectroutename-string-routeparams-any-redirectresponse)
   * [`download`](#downloadpath-string--media-options-fileoptions-fileresponse)
   * [`next`](#next-skipresponse)
+  * [`xml`](#xmlview-string-req-request-context-any-xmlresponse)
 * [Utility methods](#utility-methods)
   * [`postConstructor`](#async-postconstructor)
   * [`addToContext`](#public-addtocontextreq-request-key-string-value-any)
@@ -161,7 +162,7 @@ export default class AssetController extends BaseController {
 
 ```
 
-### `public addToContext(req: Request, key: string, value: any)`
+### `addToContext(req: Request, key: string, value: any)`
 Add a value to the current request context. Any variable added with this method will available in the template context thought the `render` method.
 
 Parameters:
