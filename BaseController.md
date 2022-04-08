@@ -184,4 +184,17 @@ Internally, the [`express-flash-message`](https://www.npmjs.com/package/express-
 
 Usually, `addSuccessMessage` and `addErrorMessage` are used instead of this method.
 
+### `addSuccessMessage(msg: string, req: Request)`
+Add a success flash message in the current request.
 
+Parameters:
+* msg: the string (can be localized) of the message
+* req: the request
+
+
+### `addErrorMessage(msg: string, req: Request)`
+Add an error flash message in the current request.
+
+Parameters:
+* msg: the string (can be localized) of the message
+* req: the request
