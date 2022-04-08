@@ -4,6 +4,7 @@
 * [Responses](#responses)
   * [`error`](#errorstatus-number-message-string-statuserror)
   * [`render`](#renderview-string-req-request-context-any-renderresponse)
+  * [`redirect`](#redirectroutename-string-routeparams-any-redirectresponse)
 * [Utility methods](#utility-methods)
   * [`postConstructor`](#async-postconstructor)
   * [`addToContext`](#public-addtocontextreq-request-key-string-value-any)
