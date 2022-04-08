@@ -123,6 +123,16 @@ Usage with the `Media` entity
 
 Generate a skip response. In this particular case, the original Express `next()` will be executed, causing the controller chain to continue its execution.
 
+### `xml(view: string, req: Request, context?: any): XmlResponse`
+Generate a response as an Xml file, but starting from a standard Nunjucks template.
+This response is very similar to the standard render response. The main difference is the `contentType`, set to `application/xml`.
+Moreover, the flash messages are ignored.
+
+Parameters:
+* view: the name of the view
+* req: the request object
+* context: a plain object containing any necessary data needed by the view
+
 
 ## Utility methods
 
