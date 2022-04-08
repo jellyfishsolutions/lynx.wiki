@@ -49,8 +49,33 @@ Parameters:
 * req: the request object
 * context: a plain object containing any necessary data needed by the view
 
+Notes:
+The `view` parameter shall be the name of the view, that is the relative path of the view without the extension, starting from the `views` folder of the module.
+
 #### Example
 ```typescript
+...
+return this.render('frontend/forgot-password', req, {
+    emailError: true,
+});
+```
+
+
+
+### `redirect(routeName: string, routeParams?: any): RedirectResponse`
+Redirect the current route to another.
+This method uses the [`route` function](#routename-string-parameters-any-string) to generate the redirect url.
+
+Parameters:
+* routeName: the new of the target route
+* routeParams: a plain object containing the parameters for the route.
+
+#### Example
+```typescript
+@GET("/")
+async index(): Promise<Response> {
+    return this.redirect("fe_login_view");
+}
 ```
 
 
