@@ -256,3 +256,19 @@ Parameters:
 
 ## Send Emails
 The `BaseController` class defines methods to directly send emails, using the client configured globally in the application.
+
+### async sendRawMail(dest: string | string[], subject: string, text: string, html: string)
+Utility method to send emails from a controller.
+This method is similar to the `sendMail` method, but define a lower level API. Indeed, it directly accepts the text and the html of the email, and not the templates urls.
+
+Parameters:
+* dest: the email destination (can also be an array of addresses)
+* subject: the subject of the email
+* text: the text version of the email
+* html the html version of the email
+
+#### Example
+```typescript
+...
+await this.sendRawMail("dest@mail.com", "Subject of the mail", "Text of the email", "<br>Html text of the <b>email</b>");
+```
