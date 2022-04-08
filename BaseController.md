@@ -178,5 +178,10 @@ this.route('no_tagged_name', { page: 5, id: 1 })
 ```
 results to `no_tagged_name?page=5&id=1`.
 
+### `addFlashMessage(msg: FlashMessage, req: Request)`
+Add a flash message in the current request.
+Internally, the [`express-flash-message`](https://www.npmjs.com/package/express-flash-message) is used.
+
+Usually, `addSuccessMessage` and `addErrorMessage` are used instead of this method.
 
 
