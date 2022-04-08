@@ -267,7 +267,7 @@ Parameters:
 * dest: the email destination (can also be an array of addresses)
 * subject: the subject of the email
 * text: the text version of the email
-* html the html version of the email
+* html: the html version of the email
 
 #### Example
 ```typescript
