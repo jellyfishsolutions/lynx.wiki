@@ -118,6 +118,10 @@ Usage with the `Media` entity
     }
 ```
 
+### `next(): SkipResponse`
+
+Generate a skip response. In this particular case, the original Express `next()` will be executed, causing the controller chain to continue its execution.
+
 
 ## Utility methods
 
