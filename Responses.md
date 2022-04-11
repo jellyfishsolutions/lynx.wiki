@@ -89,6 +89,9 @@ If a file path is specified, it is used directly to the usual `download` express
 res.download(path);
 ```
 
+Warning:
+Do not use the `options` argument if the mime type of the requested media is not an image.
+
 ### Example
 
 Usage with the `Media` entity
