@@ -132,6 +132,21 @@ Parameters:
 * msg: the string (can be localized) of the message
 * req: the request
 
+### `tr(str: string, req: Request): string`
+Utility method to obtain a translated string.
+
+Parameters:
+* str: the string key to be translated
+* req: the original request
+
+### `trFormat(str: string, req: Request, ...args: any): string`
+Utility method to obtain a translated string, formatted with parameters. Each parameter should be encoded as {0}, {1}, etc...
+
+Parameters:
+* str: the string key to be translated
+* req: the original request
+* args: the arguments to format the string
+
 ## Send Emails
 The `BaseController` class defines methods to directly send emails, using the client configured globally in the application.
 
