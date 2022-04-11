@@ -149,3 +149,17 @@ Parameters:
 ...
 await this.sendRawMail("dest@mail.com", "Subject of the mail", "Text of the email", "<br>Html text of the <b>email</b>");
 ```
+
+### `async sendMail(req: express.Request, dest: string | string[], subjectTemplateString: string, textTemplate: string, htmlTemplate: string, context: any): Promise<boolean>`
+
+Utility method to send an email from a controller. This method uses the template engine to compile the email, for text and html body and for the subject.
+This method works as the `render` method to generate a standard html page, but for emails.
+
+Parameters:
+* req: the current request
+* dest: the email destination (can also be an array of addresses)
+* subjectTemplateString: the subject of the email, that can also be a string template
+* textTemplate: the text version of the email, referencing a path in the view folders
+* htmlTemplate: the html version of the email, referencing a path in the view folders
+* context: a plain object containing any necessary data needed by the view
+
