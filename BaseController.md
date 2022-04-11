@@ -11,6 +11,7 @@
   * [`addErrorMessage`](#adderrormessagemsg-string-req-request)
 * [Send Emails](#send-emails)
   * [`sendRawMail`](#async-sendrawmaildest-string--string-subject-string-text-string-html-string)
+  * [`sendMail`](#async-sendmailreq-expressrequest-dest-string--string-subjecttemplatestring-string-texttemplate-string-htmltemplate-string-context-any-promiseboolean)
 
 ## Utility methods
 
