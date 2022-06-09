@@ -132,19 +132,21 @@ Parameters:
 * msg: the string (can be localized) of the message
 * req: the request
 
-### `tr(str: string, req: Request): string`
+### `tr(str: string, req: Request, language?: string): string`
 Utility method to obtain a translated string.
 
 Parameters:
 * str: the string key to be translated
 * req: the original request
+* language: optionally, the language can be forced using this variable 
 
-### `trFormat(str: string, req: Request, ...args: any): string`
+### `trFormat(str: string, req: Request, language: string | undefined, ...args: any): string`
 Utility method to obtain a translated string, formatted with parameters. Each parameter should be encoded as {0}, {1}, etc...
 
 Parameters:
 * str: the string key to be translated
 * req: the original request
+* language: optionally, the language can be forced using this variable
 * args: the arguments to format the string
 
 ## Send Emails
