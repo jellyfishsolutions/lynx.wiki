@@ -30,5 +30,20 @@ Parameters:
 * name: the name of the route
 * parameters: an object containing the parameters of the route
 
+### `translate(str: string, req: express.Request, language?: string)`
+This method request the translation of a string in a current request. It returns the translated string, or the same input string if no translation is found.
+
+Parameters:
+* str: the string to be translated
+* req: the request from which infer the language
+* language: optionally, the language can be forced using this variable
+
+This method could also be called without a `req` context. In this case, it is necessary to provide an empty non-null object as the request, with the appropriate cast to any:
+```
+app.trnaslate('string_to_translate', {} as any, 'it');
+```
+
+
+
 ### `async postConstructor()`
 
