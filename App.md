@@ -14,5 +14,8 @@ It is necessary to overriding the standard methods available in the `ErrorContro
 
 ## Methods
 
+### `async executeMigrations()`
+This method will execute the migrations. By default, this method will be executed automatically during the app startup.
+
 ### `async postConstructor()`
 
