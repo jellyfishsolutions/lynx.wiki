@@ -1,6 +1,8 @@
 # App class
 
 ## Index
+* [Properties](#properties)
+* [Methods](#methods)
 
 ## Properties 
 
