@@ -43,7 +43,30 @@ This method could also be called without a `req` context. In this case, it is ne
 app.trnaslate('string_to_translate', {} as any, 'it');
 ```
 
+### `translateFormat(str: string, req: express.Request, language: string | undefined, ...args: any)`
+This method request the translation of a string in a current request, adding also formatted arguments. It returns the translated string, or the same input string if no translation is found, with the formatted arguments.
 
+Each argument should be encoded as {0}, {1}, etc...
+
+Parameters:
+* str: the string key to be translated
+* req: the original request
+* language: optionally, the language can be forced using this variable
+* args: the arguments to format the string
+
+As for the non-formatted version, this method could also be called without a `req` context. In this case, it is necessary to provide an empty non-null object as the request, with the appropriate cast to any.
+
+Example:
+en.json:
+```
+{
+    "welcome_msg": "Hi {0}! Welcome to our dashboard!"
+}
+```
+From typescript:
+```
+app.trnaslate('welcome_msg', req, 'it', user.name);
+```
 
 ### `async postConstructor()`
 
