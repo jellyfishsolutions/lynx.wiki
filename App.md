@@ -1,5 +1,8 @@
 # App class
 
+the `App` class is the entry point of a Lynx application.
+Once created, it dynamically load all the modules and their features (controllers, middleware, etc..).
+
 ## Index
 * [Properties](#properties)
 * [Methods](#methods)
