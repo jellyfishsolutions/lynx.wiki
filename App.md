@@ -17,5 +17,11 @@ It is necessary to overriding the standard methods available in the `ErrorContro
 ### `async executeMigrations()`
 This method will execute the migrations. By default, this method will be executed automatically during the app startup.
 
+### `startServer(port: number)`
+Starting the http server on the specified port.
+
+Parameters:
+* port: the listening port of the http server
+
 ### `async postConstructor()`
 
