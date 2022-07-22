@@ -40,7 +40,7 @@ Parameters:
 
 This method could also be called without a `req` context. In this case, it is necessary to provide an empty non-null object as the request, with the appropriate cast to any:
 ```
-app.trnaslate('string_to_translate', {} as any, 'it');
+app.translate('string_to_translate', {} as any, 'it');
 ```
 
 ### `translateFormat(str: string, req: express.Request, language: string | undefined, ...args: any)`
@@ -65,8 +65,12 @@ en.json:
 ```
 From typescript:
 ```
-app.trnaslate('welcome_msg', req, 'it', user.name);
+app.translateFormat('welcome_msg', req, 'it', user.name);
 ```
 
-### `async postConstructor()`
+### `generateTokenForUser(user: User): string`
+Utility method to generate a user token (JWT) using the secret defined in the configuration.
+
+Parameters:
+* user the user
 
