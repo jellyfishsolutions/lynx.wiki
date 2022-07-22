@@ -23,5 +23,12 @@ Starting the http server on the specified port.
 Parameters:
 * port: the listening port of the http server
 
+### `route(name: string, parameters?: any)`
+Proxy method to the usual `route` method available from the [controller](https://github.com/jellyfishsolutions/lynx/wiki/BaseController#routename-string-parameters-any-string)
+
+Parameters:
+* name: the name of the route
+* parameters: an object containing the parameters of the route
+
 ### `async postConstructor()`
 
