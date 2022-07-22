@@ -1,5 +1,10 @@
 # BaseController
 
+The `BaseController` class is the base class for any controller.
+This class can be used for two purposes.
+The main purpose is to define a controller that contains actions that responds to routes, using the `Route` annotation combined with the verbs annotations (`GET`, `POST`, ...). In this case, the class shall be defined inside a `controllers` folder of a module, and exported as default class.
+The secondary purpose is to add functionalities to the `BaseController`, without adding actions, in order to enable the creation of other controllers.
+
 ## Index
 * [Responses](https://github.com/jellyfishsolutions/lynx/wiki/Responses)
 * [Utility methods](#utility-methods)
